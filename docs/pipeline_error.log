@@ -1,6 +1,6 @@
 === RUNNING FEATURE PIPELINE ===
-2026-12-08 02:23:24,798 INFO: Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: In FT2Font: Can not load face (unknown file format; error code 0x2)
-2026-12-08 02:23:25,188 INFO: generated new fontManager
+2026-12-08 23:39:43,717 INFO: Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: In FT2Font: Can not load face (unknown file format; error code 0x2)
+2026-12-08 23:39:43,777 INFO: generated new fontManager
 Local environment
 Added the following directory to the PYTHONPATH: /home/runner/work/Air-Quality-Prediction-Service-Madrid/Air-Quality-Prediction-Service-Madrid
 HopsworksSettings initialized!
