@@ -1,6 +1,6 @@
 === RUNNING FEATURE PIPELINE ===
-2026-12-20 17:26:33,152 INFO: Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: In FT2Font: Can not load face (unknown file format; error code 0x2)
-2026-12-20 17:26:33,217 INFO: generated new fontManager
+2026-12-21 21:11:52,835 INFO: Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: In FT2Font: Can not load face (unknown file format; error code 0x2)
+2026-12-21 21:11:52,928 INFO: generated new fontManager
 Local environment
 Added the following directory to the PYTHONPATH: /home/runner/work/Air-Quality-Prediction-Service-Madrid/Air-Quality-Prediction-Service-Madrid
 HopsworksSettings initialized!
@@ -156,8 +156,8 @@ HopsworksSettings initialized!
 [32m     56[39m     [38;5;28;01mexcept[39;00m [38;5;167;01mImportError[39;00m:
 [32m     57[39m         __version__ = [38;5;28;01mNone[39;00m
 [32m---> [39m[32m59[39m [38;5;28;01mfrom[39;00m[38;5;250m [39m[34;01mpyarrow[39;00m[34;01m.[39;00m[34;01mlib[39;00m[38;5;250m [39m[38;5;28;01mimport[39;00m (BuildInfo, CppBuildInfo, RuntimeInfo, set_timezone_db_path,
-[32m     60[39m                          MonthDayNano, VersionInfo, build_info, cpp_build_info,
-[32m     61[39m                          cpp_version, cpp_version_info, runtime_info,
+[32m     60[39m                          Month, DayTime, MonthDayNano, VersionInfo, build_info,
+[32m     61[39m                          cpp_build_info, cpp_version, cpp_version_info, runtime_info,
 [32m     62[39m                          cpu_count, set_cpu_count, enable_signal_handlers,
 [32m     63[39m                          io_thread_count, is_opentelemetry_enabled, set_io_thread_count)
 [32m     66[39m [38;5;28;01mdef[39;00m[38;5;250m [39m[34mshow_versions[39m():
